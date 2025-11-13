@@ -1,0 +1,85 @@
+main {
+  display: flex;  /* Activa flexbox para layout en fila */
+  justify-content: center; /* Centra horizontalmente los ítems dentro del main */
+  align-items: flex-start;/* Alinea los ítems arriba (inicio del eje cruzado) */
+  gap: 40px; /* Espacio entre columnas/tarjetas */
+  padding: 40px 20px;/* Relleno interno: arriba/abajo 40px, lados 20px */
+  flex-wrap: wrap;/* Permite que los ítems salten a la siguiente línea si no caben */
+  max-width: 1000px; /* Ancho máximo del contenido para no estirar demasiado en pantallas grandes */
+  margin: auto;/* Centra el main dentro de la página */
+}
+h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 35px;
+  color: #f9f9fa;
+  text-shadow: 0 0 10px rgba(9, 9, 9, 0.8);
+}
+
+.formulario {
+  flex: 1 1 400px;
+  background: #7b7979b6;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(30,144,255,0.6);/* Sombra con tinte azul para efecto glow */
+  transition: transform 0.3s, box-shadow 0.3s;/* Animación suave al cambiar transform/sombra (hover, etc.) */
+}
+
+.formulario h3 {
+  color: #05050585;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 30px; /* Tamaño del subtítulo */
+  margin-bottom: 30px;/* Separación inferior del subtítulo */
+  text-shadow: 0 0 8px rgba(250, 246, 246, 0.8);
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: none;
+  background: #222;
+  color: #fff;
+  font-size: 14px;
+}
+
+input:focus {
+  outline: 2px solid #040307;
+  background: #504f4f28;
+}
+
+button {
+  width: 100%; /* Botón ocupa todo el ancho disponible */
+  padding: 12px; /* Relleno interno para mayor área clicable */
+  border: none; /* Sin borde */
+  border-radius: 8px; /* Esquinas redondeadas */
+  background: #1E90FF; /* Azul principal (DodgerBlue) */
+  color: #fff; /* Texto en blanco */
+  font-weight: bold; /* Énfasis tipográfico */
+  font-size: 15px; /* Tamaño de fuente del botón */
+  cursor: pointer; /* Cursor de mano al pasar por encima */
+  transition: all 0.3s ease-in-out; /* Animación suave para cambios visuales */
+}
+
+button:hover {
+  background: #34d5ee; /* Cambia a verde neón */
+  color: #000; /* Texto negro para contraste con el verde */
+  transform: scale(1.05); /* Efecto de “crecer” ligeramente */
+}
+
+/* imagen perfil fondo login, perfil*/
+html, body { min-height: 100vh; }
+
+body.perfil-bg {
+  background-image: url("https://wallpapers.com/images/featured/tienda-i5s6es944n29q9sp.jpg"); /* <-- cambia aquí */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed; /* efecto suave */
+}
+
+.perfil-card,
+.perfil-extra {
+  background: rgba(17, 17, 17, 0.85); 
+}

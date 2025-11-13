@@ -1,0 +1,107 @@
+body {
+  font-family: 'Roboto', sans-serif;
+  background: #f54949;
+  color: #090909;
+  margin: 20px;
+}
+
+h2, h3 {
+  font-family: 'Orbitron', sans-serif;
+  color: #f8f4f3; /* TITULOS*/
+}
+
+.filtros {
+  margin: 20px 0;
+  text-align: center;
+}
+
+.filtros button {
+  margin: 5px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  background: #f47126; /*BONOTES DE OPCIONES*/
+  color: #350e0e; /*LETRAS BOTONES OPCIONES*/
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.filtros button:hover {
+  background: #39FF14; /*SEGUNDO COLOR BOTON OPCIONES*/
+  color: black; /*LETRAS SEGUNDO COLOR BOTON*/
+  transform: scale(1.05);
+}
+
+.producto-card {
+  background: #899ee9a5; /*FONDO MUESTRA PRODUCTOS*/
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(1, 11, 23, 0.6);/*COLOR BORDE CUADRO PRODUCTOS*/
+}
+
+.producto-card img {
+  width: 150px;
+  border-radius: 8px;
+}
+
+.producto-card .info {
+  flex: 1;
+}
+
+.producto-card h4 {
+  margin: 0;
+  color: #1f0979; /* TITULO PRODUCTOS*/
+}
+
+.btn-agregar {
+  margin-top: 10px;
+  padding: 8px 12px;
+  background: #1E90FF; /*COLOR BOTON AGREGAR*/
+  color: #fff; /*LETRA BOTON AGREGAR*/
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-agregar:hover {
+  background: #603afc; /*SEGUNDO COLOR BOTON AGREGAR*/
+  color: black;/*SEGUNDO COLOR LETRA BOTON AGREGAR*/
+}
+
+#carrito {
+  position: fixed;
+  right: 20px;
+  background: #5b55fe;
+  border: 2px solid #e58241;
+  border-radius: 10px;
+  padding: 15px;
+  width: 250px;
+}
+
+#total {
+  font-weight: bold;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+
+/* imagen perfil fondo login, perfil*/
+html, body { min-height: 100vh; }
+
+body.perfil-bg {
+  background-image: url("https://wallpapers.com/images/featured/tienda-i5s6es944n29q9sp.jpg"); /* <-- cambia aquí */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed; /* efecto suave */
+}
+
+.perfil-card,
+.perfil-extra {
+  background: rgba(17, 17, 17, 0.85); 
+}

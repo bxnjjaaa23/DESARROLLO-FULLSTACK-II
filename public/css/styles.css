@@ -1,0 +1,171 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+ /*barra de nav con menu*/
+    padding: 10px 20px;
+    border-bottom: 2px solid #1e8fff53;/*liena de envios a ...*/
+}
+
+.acciones {
+    display: flex;
+    gap: 15px;
+}
+
+.acciones a {
+    color: #fff; /*letras de barra nav*/
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.acciones a:hover {
+    color: brown;/*segundo color letras barra nav*/
+}
+
+.mensaje-top {
+    background: #cae0f549;/*fondo mensaje envios a todo...*/
+    text-align: center;
+    padding: 1px;
+}
+.mensajes-top p {
+    font-size: 15px;
+    color: black;/*letras de mensaje top*/
+}
+
+.mensaje-top strong {
+    color: rgb(235, 11, 11); /*20% de descuento*/
+}
+
+body {
+    background-color: #504f4f;/* fondo completo del cuerpo*/
+    color: #fbf8f8;
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+h1,
+h2 {
+    font-family: 'Orbitron', sans-serif;
+}
+
+header {
+    background-color: #111;
+    display: center;
+    align-items: center;
+    background: linear-gradient(rgba(30, 144, 250, 0.201), rgba(0, 0, 0, 0.378));
+
+}
+
+nav ul {
+
+    display: flex;
+    gap: 100px;
+}
+
+nav a {
+    color: #1E90FF;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(4, 19, 2, 0.5)), url('https://wallpapers.com/images/featured/tienda-i5s6es944n29q9sp.jpg') center/cover no-repeat;
+    color: #fff; /*titulo bienvenidos...*/
+    text-align: center;
+    padding: 100px 20px;
+    font-weight: bold;
+    font-family: 'Roboto', sans-serif;
+}
+
+.btn {
+    background-color: #1E90FF;
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 5px;
+    font-family: 'Roboto', sans-serif;
+    text-decoration: none;
+
+}
+
+.btn:hover {
+    background-color: #cda2a2;/*segun boton catalgo*/
+    
+}
+
+section {
+    padding: 20px;
+}
+
+#nosotros {
+
+    border: 2px solid #1E90FF;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px;
+
+}
+
+#nosotros article {
+    border-left: 10px solid #1E90FF;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+
+}
+
+#contacto {
+    
+    padding: 40px 20px;
+    text-align: center;
+    border-radius: 12px;
+    margin: 40px auto;
+    max-width: 600px;
+    box-shadow: 0 0 20px rgba(30, 144, 255, 0.6);
+}
+
+#contacto h2 {
+    font-family: 'Orbitron', sans-serif;
+    color: #f9f6f6;
+    font-size: 26px;
+    margin-bottom: 20px;
+    text-shadow: 0 0 8px rgba(251, 128, 128, 0.8);
+}
+
+#contacto a {
+    display: inline-block;
+    background: #1E90FF;
+    color: #fff;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    letter-spacing: 1px;
+    box-shadow: 0 0 12px rgba(30, 144, 255, 0.6);
+    
+}
+
+#contacto a:hover {
+    background: #cda2a2;
+    color: #ffffff;
+    box-shadow: 0 0 18px rgba(251, 164, 164, 0.9);
+    transform: scale(1.05);
+}
+
+footer {
+    background-color: #151414;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+    font-size: 0.9em;
+}
+
+.logo {
+  mix-blend-mode: normal;
+  background: transparent;
+}

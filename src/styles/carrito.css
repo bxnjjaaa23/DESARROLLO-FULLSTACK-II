@@ -1,0 +1,20 @@
+.btn-agregar:hover {
+  background: #5552f1; /*SEGUNDO COLOR BOTON AGREGAR*/
+  color: rgb(250, 248, 248);/*SEGUNDO COLOR BOTON AGREGAR*/
+}
+
+#carrito {
+  position: fixed;
+  right: 20px;
+  background: #053477;
+  border: 2px solid #f64a44;/*BORDE CARRITO*/
+  border-radius: 10px;
+  padding: 15px;
+  width: 250px;
+}
+
+#total {
+  font-weight: bold;
+  font-size: 16px;
+  margin-top: 10px;
+}

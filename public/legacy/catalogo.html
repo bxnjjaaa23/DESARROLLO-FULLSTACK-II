@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron&family=Roboto&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/catalogo.css">
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="/css/carrito.css">
+</head>
+
+<body class="perfil-bg">
+  ...
+</body>
+
+<body>
+    <header id="header"></header>
+
+    <h2 style="text-align: center;">Catalogo de productos</h2>
+
+    <nav class="filtros">
+        <button onclick="location.href='#Poleras'">Poleras</button>
+        <button onclick="location.href='#Accesorios'">Accesorios</button>
+        <button onclick="location.href='#Zapatillas'">Zapatillas</button>  
+        <button onclick="location.href='#Polerones'">Polerones</button>      
+    </nav>
+    
+    <div id="carrito">
+        <h3>🛒 Carrito</h3>
+        <ul id="lista-carrito"></ul>
+        <p id="total">Total: 0 CLP</p>
+    </div>
+
+    <section id="Poleras">
+        <h3>Poleras</h3>
+        <div class="cards-container">
+            
+            <div class="producto-card">
+                <img src="/img/poleraH.png" alt="polera" />
+                <div class="info">
+                    <h4>Polera de Hombre</h4>
+                    <p><strong>Código:</strong> JM001</p>
+                    <p><strong>Precio:</strong> $29.990 CLP</p>
+                    <p><strong>Descripción:</strong> 
+                        Polera Jordan blanca con estampado</p>
+                    <button class="btn-agregar" data-nombre="Polera" data-precio="29990">Agregar</button>
+                    <p><strong>Tu opinión nos importa:</strong> </p>
+                        <select name="rating">
+                            <option value="5">5 - Excelente</option>
+                            <option value="4">4 - Muy bueno</option>
+                            <option value="3">3 - Normal</option>
+                            <option value="2">2 - Malo</option>
+                            <option value="1">1 - Muy malo</option>
+                        </select>
+                    </label>
+                    <br>
+                    <br>
+                    <textarea name="comentario" placeholder="Escribe tu reseña..." required></textarea>
+                    <br>
+                    <button type="submit">Enviar</button>
+                    <button class="compartir">compartir</button>
+                </div>  
+            </div>
+            
+            <div class="producto-card">
+                <img src="/img/poleraM.png" alt="poleraM" />
+                <div class="info">
+                    <h4>Polera de Mujer</h4>
+                    <p><strong>Código:</strong> JM002</p>
+                    <p><strong>Precio:</strong> $24.990 CLP</p>
+                    <p><strong>Descripción:</strong> 
+                        Polera Jordan mujer .</p>
+                    <button class="btn-agregar" data-nombre="PoleraMujer" data-precio="24990">Agregar</button>
+                    <p><strong>Tu opinión nos importa:</strong> </p>
+                        <select name="rating">
+                            <option value="5">5 - Excelente</option>
+                            <option value="4">4 - Muy bueno</option>
+                            <option value="3">3 - Normal</option>
+                            <option value="2">2 - Malo</option>
+                            <option value="1">1 - Muy malo</option>
+                        </select>
+                    </label>
+                    <br>
+                    <br>
+                    <textarea name="comentario" placeholder="Escribe tu reseña..." required></textarea>
+                    <br>
+                    <button type="submit">Enviar</button>
+                    <button class="compartir">compartir</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="Accesorios">
+        <h3>Accesorios</h3>
+        <div class="cards-container">
+            
+            <div class="producto-card">
+                <img src="/img/gorro.jpeg" alt="Gorro" />
+                <div class="info">
+                    <h4>Gorro</h4>
+                    <p><strong>Código:</strong> AC001</p>
+                    <p><strong>Precio:</strong> $59.990 CLP</p>
+                    <p><strong>Descripción:</strong> 
+                        Gorro Jordan negro.</p>
+                    <button class="btn-agregar" data-nombre="Gorro" data-precio="59990">Agregar</button>
+                    <p><strong>Tu opinión nos importa:</strong> </p>
+                        <select name="rating">
+                            <option value="5">5 - Excelente</option>
+                            <option value="4">4 - Muy bueno</option>
+                            <option value="3">3 - Normal</option>
+                            <option value="2">2 - Malo</option>
+                            <option value="1">1 - Muy malo</option>
+                        </select>
+                    </label>
+                    <br>
+                    <br>
+                    <textarea name="comentario" placeholder="Escribe tu reseña..." required></textarea>
+                    <br>
+                    <button type="submit">Enviar</button>
+                    <button class="compartir">compartir</button>
+                </div>
+            </div>
+
+            <div class="producto-card">
+                <img src="/img/mochila.jpg" alt="Mochila" />
+                <div class="info">
+                    <h4>Mochila Jordan</h4>
+                    <p><strong>Código:</strong> PP001</p>
+                    <p><strong>Precio:</strong> $69.990 CLP</p>
+                    <p><strong>Descripción:</strong>
+                        Mochila Jordan blanca</p>
+                    <button class="btn-agregar" data-nombre="Mochila" data-precio="69990">Agregar</button>
+                    <p><strong>Tu opinión nos importa:</strong> </p>
+                        <select name="rating">
+                            <option value="5">5 - Excelente</option>
+                            <option value="4">4 - Muy bueno</option>
+                            <option value="3">3 - Normal</option>
+                            <option value="2">2 - Malo</option>
+                            <option value="1">1 - Muy malo</option>
+                        </select>
+                    </label>
+                    <br>
+                    <br>
+                    <textarea name="comentario" placeholder="Escribe tu reseña..." required></textarea>
+                    <br>
+                    <button type="submit">Enviar</button>
+                    <button class="compartir">compartir</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="Zapatillas">
+        <h3>Zapatillas</h3>
+        <div class="cards-container">
+            
+            <div class="producto-card">
+                <img src="/img/zapatillas.jpeg" alt="Zapatillas Hombre"/>
+                <div class="info">
+                    <h4>Zapatillas de Hombre</h4>
+                    <p><strong>Código:</strong> CO001</p>
+                    <p><strong>Precio:</strong> $149.990 CLP</p>
+                    <p><strong>Descripción:</strong> 
+                        Zapatilla Nike Air Jordan 13 Retro 2023 Negro Rojo de Hombre.</p>
+                    <button class="btn-agregar" data-nombre="ZapatillasDeHombre" data-precio="149990">Agregar</button>
+                    <p><strong>Tu opinión nos importa:</strong> </p>
+                        <select name="rating">
+                            <option value="5">5 - Excelente</option>
+                            <option value="4">4 - Muy bueno</option>
+                            <option value="3">3 - Normal</option>
+                            <option value="2">2 - Malo</option>
+                            <option value="1">1 - Muy malo</option>
+                        </select>
+                    </label>
+                    <br>
+                    <br>
+                    <textarea name="comentario" placeholder="Escribe tu reseña..." required></textarea>
+                    <br>
+                    <button type="submit">Enviar</button>
+                    <button class="compartir">compartir</button>
+                </div>
+            </div>
+
+            <div class="producto-card">
+                <img src="/img/zapatillasM.jpg" alt="zapatillasM" />
+                <div class="info">
+                    <h4>Zapatilla de Mujer</h4>
+                    <p><strong>Código:</strong> SG001</p>
+                    <p><strong>Precio:</strong> $129.990 CLP</p>
+                    <p><strong>Descripción:</strong> 
+                            Jordan 1 Mid Pink Oxford Brown (Women's)</p>
+                    <button class="btn-agregar" data-nombre="zapatillasM" data-precio="129990">Agregar</button>
+                    <p><strong>Tu opinión nos importa:</strong> </p>
+                        <select name="rating">
+                            <option value="5">5 - Excelente</option>
+                            <option value="4">4 - Muy bueno</option>
+                            <option value="3">3 - Normal</option>
+                            <option value="2">2 - Malo</option>
+                            <option value="1">1 - Muy malo</option>
+                        </select>
+                    </label>
+                    <br>
+                    <br>
+                    <textarea name="comentario" placeholder="Escribe tu reseña..." required></textarea>
+                    <br>
+                    <button type="submit">Enviar</button>
+                    <button class="compartir">compartir</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="Polerones">
+        <h3>Polerones</h3>
+        <div class="cards-container">
+            <div class="producto-card">
+                <img src="/img/polerones.jpg" alt="Poleron" />
+                <div class="info">
+                    <h4>Polerones</h4>
+                    <p><strong>Código:</strong> PL001</p>
+                    <p><strong>Precio:</strong> $21.990 CLP</p>
+                    <p><strong>Descripción:</strong>
+                        Un poleron comodo y con estilo, Elige el tuyo.</p>
+                    <button class="btn-agregar" data-nombre="Polerones" data-precio="21990">Agregar</button>
+                    <p><strong>Tu opinión nos importa:</strong> </p>
+                        <select name="rating">
+                            <option value="5">5 - Excelente</option>
+                            <option value="4">4 - Muy bueno</option>
+                            <option value="3">3 - Normal</option>
+                            <option value="2">2 - Malo</option>
+                            <option value="1">1 - Muy malo</option>
+                        </select>
+                    </label>
+                    <br>
+                    <br>
+                    <textarea name="comentario" placeholder="Escribe tu reseña..." required></textarea>
+                    <br>
+                    <button type="submit">Enviar</button>
+                    <button class="compartir">compartir</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2025 Super Tienda B•G•J</p>
+    </footer>
+
+    <script src="/js/script.js"></script>
+    <script src="/js/catalogo.js"></script>
+    <script src="/js/carrito.js"></script>
+</body>
+</html>
